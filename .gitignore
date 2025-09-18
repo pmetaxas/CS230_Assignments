@@ -1,0 +1,12 @@
+# Java class files
+*.class
+
+# BlueJ files
+*.ctxt
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
